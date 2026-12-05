@@ -4,7 +4,7 @@
 
 I design and ship LLM-powered applications: multi-agent workflows, RAG pipelines, and evaluation and observability tooling that make them reliable in production. B.Tech in AI & Data Science (CGPA 9.2/10), based in Pune, India.
 
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/eshwar10)
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Eshwar60774313)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:eshwargbhore10@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eshwar10)
 
